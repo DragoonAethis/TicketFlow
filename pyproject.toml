@@ -8,6 +8,6 @@ dependencies = [
     "uvicorn>=0.40.0",
     "jinja2>=3.1.6",
     "gql[httpx]>=3.5.3,<4.0.0",
-    "pydantic-settings>=2.12.0",
+    "pydantic-settings>=2.14.2",
     "python-multipart>=0.0.27",
 ]
